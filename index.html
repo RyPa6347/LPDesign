@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LP Design — Residential Design &amp; Remodeling Consulting</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            stoneBg: '#F7F5F0', stoneCard: '#FFFFFF', stoneBorder: '#E5E0D8', charcoal: '#1F2421',
+            mutedText: '#5C615D', sage: '#6B705C', sageDark: '#555A48', bronze: '#A58A6E',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        }
+      }
+    };
+  </script>
+  <style>
+    body { background-color: #F7F5F0; color: #1F2421; font-family: 'Inter', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+    .arch-bg {
+      background-image: linear-gradient(to right, rgba(31, 36, 33, 0.03) 1px, transparent 1px), linear-gradient(to bottom, rgba(31, 36, 33, 0.03) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    .animate-fade-up { animation: fadeUp 0.6s ease-out forwards; }
+    #qrcode img, #qrcode canvas { margin: 0 auto; border-radius: 0.75rem; display: block; }
+  </style>
+</head>
+<body class="arch-bg min-h-screen flex flex-col items-center justify-between px-4 py-8 sm:py-12">
+  <main class="w-full max-w-md bg-stoneCard border border-stoneBorder rounded-3xl shadow-[0_20px_50px_-20px_rgba(31,36,33,0.12)] overflow-hidden animate-fade-up">
+    <div class="h-1.5 w-full bg-gradient-to-r from-sage via-bronze to-sage"></div>
+    <div class="px-6 pt-10 pb-8 sm:px-8">
+      <header class="flex flex-col items-center text-center mb-8">
+        <div class="w-20 h-20 rounded-2xl border border-stoneBorder bg-stoneBg flex items-center justify-center mb-5 shadow-inner relative">
+          <div class="absolute inset-1.5 rounded-xl border border-bronze/40 pointer-events-none"></div>
+          <svg width="44" height="44" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="LP Design Monogram">
+            <path d="M10 10V38H24" stroke="#1F2421" stroke-width="2.2" stroke-linecap="square"/>
+            <path d="M24 38V10H31.5C35.6421 10 39 13.3579 39 17.5C39 21.6421 35.6421 25 31.5 25H24" stroke="#6B705C" stroke-width="2.2" stroke-linecap="square"/>
+            <circle cx="38" cy="36" r="2.2" fill="#A58A6E"/>
+          </svg>
+        </div>
+        <h1 class="font-serif text-4xl sm:text-5xl font-semibold tracking-tight text-charcoal leading-none">LP Design</h1>
+        <p class="mt-3 text-xs sm:text-sm uppercase tracking-[0.18em] text-bronze font-medium max-w-xs leading-relaxed">Residential Home Exterior &amp; Interior Design and Remodeling Consulting</p>
+      </header>
+      <div class="flex items-center gap-3 mb-7"><div class="h-px flex-1 bg-stoneBorder"></div><div class="w-1.5 h-1.5 rotate-45 bg-bronze/70"></div><div class="h-px flex-1 bg-stoneBorder"></div></div>
+      <section class="mb-8 text-center">
+        <p id="displayBio" class="text-sm sm:text-[15px] text-mutedText leading-relaxed font-normal">Helping homeowners reimagine, plan, and execute thoughtful residential exterior and interior design and remodeling projects—from initial vision and spatial flow to material selection and remodeling consulting.</p>
+      </section>
+      <section class="space-y-3 mb-8" aria-label="Contact actions">
+        <a id="linkedinLink" href="https://www.linkedin.com/in/lisapiperleedap" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-3 py-3.5 px-5 rounded-2xl bg-charcoal hover:bg-[#2d332f] active:scale-[0.99] text-white font-medium text-sm transition-all shadow-sm">
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+          <span>Connect on LinkedIn</span>
+        </a>
+        <a id="emailLink" href="mailto:lisanpappas@gmail.com" class="w-full flex items-center justify-center gap-3 py-3.5 px-5 rounded-2xl bg-sage hover:bg-sageDark active:scale-[0.99] text-white font-medium text-sm transition-all shadow-sm">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"/></svg>
+          <span>Send an Email</span>
+        </a>
+        <div class="grid grid-cols-2 gap-3 pt-1">
+          <button type="button" onclick="downloadVCard()" class="flex items-center justify-center gap-2 py-3 px-3 rounded-xl border border-stoneBorder bg-stoneBg hover:border-bronze/60 active:scale-[0.98] text-charcoal text-xs font-medium transition-all">
+            <svg class="w-4 h-4 text-sage" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M18 7.5v3m0 0v3m0-3h3m-3 0h-3m-2.25-4.125a3.375 3.375 0 1 1-6.75 0 3.375 3.375 0 0 1 6.75 0ZM3 19.235v-.11a6.375 6.375 0 0 1 12.75 0v.109A12.318 12.318 0 0 1 9.374 21c-2.331 0-4.512-.645-6.374-1.766Z"/></svg><span>Save Contact</span>
+          </button>
+          <button type="button" onclick="copyEmailAddress()" class="flex items-center justify-center gap-2 py-3 px-3 rounded-xl border border-stoneBorder bg-stoneBg hover:border-bronze/60 active:scale-[0.98] text-charcoal text-xs font-medium transition-all">
+            <svg class="w-4 h-4 text-bronze" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15.666 3.888A2.25 2.25 0 0 0 13.5 2.25h-3c-1.03 0-1.9.693-2.166 1.638m7.332 0c.055.194.084.4.084.612v0a.75.75 0 0 1-.75.75H9a.75.75 0 0 1-.75-.75v0c0-.212.03-.418.084-.612m7.332 0c.646.049 1.288.11 1.927.184 1.1.128 1.907 1.077 1.907 2.185V19.5a2.25 2.25 0 0 1-2.25 2.25H6.75A2.25 2.25 0 0 1 4.5 19.5V6.257c0-1.108.806-2.057 1.907-2.185a48.208 48.208 0 0 1 1.927-.184"/></svg><span id="copyBtnLabel">Copy Email</span>
+          </button>
+        </div>
+        <p class="text-center text-xs text-mutedText/80 pt-1"><span id="displayEmailText">lisanpappas@gmail.com</span></p>
+      </section>
+      <section class="mb-6">
+        <h2 class="text-[11px] uppercase tracking-[0.2em] text-mutedText font-semibold text-center mb-4">Core Services</h2>
+        <div class="space-y-2.5">
+          <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-stoneBg border border-stoneBorder/70">
+            <div class="w-9 h-9 rounded-xl bg-white border border-stoneBorder flex items-center justify-center shrink-0 text-sage"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 0 1 6 3.75h2.25A2.25 2.25 0 0 1 10.5 6v2.25a2.25 2.25 0 0 1-2.25 2.25H6a2.25 2.25 0 0 1-2.25-2.25V6ZM3.75 15.75A2.25 2.25 0 0 1 6 13.5h2.25a2.25 2.25 0 0 1 2.25 2.25V18a2.25 2.25 0 0 1-2.25 2.25H6A2.25 2.25 0 0 1 3.75 18v-2.25ZM13.5 6a2.25 2.25 0 0 1 2.25-2.25H18A2.25 2.25 0 0 1 20.25 6v2.25A2.25 2.25 0 0 1 18 10.5h-2.25a2.25 2.25 0 0 1-2.25-2.25V6ZM13.5 15.75A2.25 2.25 0 0 1 15.75 13.5H18a2.25 2.25 0 0 1 2.25 2.25V18A2.25 2.25 0 0 1 18 20.25h-2.25A2.25 2.25 0 0 1 13.5 18v-2.25Z"/></svg></div>
+            <div><h3 class="text-sm font-medium text-charcoal">Interior Design &amp; Space Planning</h3><p class="text-xs text-mutedText mt-0.5 leading-relaxed">Functional layouts, cohesive finishes, lighting concepts, and timeless material palettes.</p></div>
+          </div>
+          <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-stoneBg border border-stoneBorder/70">
+            <div class="w-9 h-9 rounded-xl bg-white border border-stoneBorder flex items-center justify-center shrink-0 text-bronze"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25"/></svg></div>
+            <div><h3 class="text-sm font-medium text-charcoal">Exterior Facades &amp; Curb Appeal</h3><p class="text-xs text-mutedText mt-0.5 leading-relaxed">Architectural exterior updates, siding, color harmony, entryways, and outdoor living vision.</p></div>
+          </div>
+          <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-stoneBg border border-stoneBorder/70">
+            <div class="w-9 h-9 rounded-xl bg-white border border-stoneBorder flex items-center justify-center shrink-0 text-sage"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 0 0 2.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 0 0-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m0 0H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V9.375c0-.621-.504-1.125-1.125-1.125H8.25Z"/></svg></div>
+            <div><h3 class="text-sm font-medium text-charcoal">Remodeling Consulting &amp; Guidance</h3><p class="text-xs text-mutedText mt-0.5 leading-relaxed">Practical advice on scope, layout priorities, finishes, and design direction before you build.</p></div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <footer class="bg-stoneBg/80 border-t border-stoneBorder px-6 py-4 text-center"><p class="text-xs font-medium text-charcoal">&copy; 2026 LP Design</p><p class="text-[11px] text-mutedText mt-0.5">Residential Design &amp; Remodeling Consulting</p></footer>
+  </main>
+  <div class="mt-5 flex justify-center">
+    <button type="button" onclick="openOwnerModal()" class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs text-mutedText hover:text-charcoal bg-white/70 hover:bg-white border border-stoneBorder transition-all shadow-sm">
+      <svg class="w-3.5 h-3.5 text-bronze" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 4.875c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5A1.125 1.125 0 0 1 3.75 9.375v-4.5ZM3.75 14.625c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5a1.125 1.125 0 0 1-1.125-1.125v-4.5ZM13.5 4.875c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5A1.125 1.125 0 0 1 13.5 9.375v-4.5Z"/><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 6.75h.75v.75h-.75v-.75ZM6.75 16.5h.75v.75h-.75v-.75ZM16.5 6.75h.75v.75h-.75v-.75ZM13.5 13.5h.75v.75h-.75v-.75ZM13.5 19.5h.75v.75h-.75v-.75ZM19.5 13.5h.75v.75h-.75v-.75ZM19.5 19.5h.75v.75h-.75v-.75ZM16.5 16.5h.75v.75h-.75v-.75Z"/></svg>
+      <span>Owner Tools: Customize &amp; QR Code</span>
+    </button>
+  </div>
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 bg-charcoal text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-lg opacity-0 pointer-events-none transition-opacity duration-300 z-50">Copied!</div>
+  <div id="ownerModal" class="fixed inset-0 bg-charcoal/50 backdrop-blur-sm hidden items-center justify-center p-4 z-40" onclick="handleBackdropClick(event)">
+    <div class="bg-stoneCard border border-stoneBorder rounded-3xl w-full max-w-md max-h-[90vh] overflow-y-auto shadow-2xl p-6">
+      <div class="flex items-center justify-between mb-5"><div><h2 class="font-serif text-2xl font-semibold text-charcoal">Owner Tools</h2><p class="text-xs text-mutedText">Edit your links live &amp; generate a QR code</p></div>
+        <button type="button" onclick="closeOwnerModal()" class="w-8 h-8 rounded-full bg-stoneBg hover:bg-stoneBorder/70 flex items-center justify-center text-charcoal transition-colors" aria-label="Close modal"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12"/></svg></button>
+      </div>
+      <div class="space-y-4 mb-6">
+        <div><label for="inputLinkedIn" class="block text-xs font-medium text-charcoal mb-1">LinkedIn Profile URL</label><input id="inputLinkedIn" type="url" value="https://www.linkedin.com/in/lisapiperleedap" placeholder="https://www.linkedin.com/in/your-name" class="w-full px-3.5 py-2.5 text-sm rounded-xl border border-stoneBorder bg-stoneBg focus:outline-none focus:ring-2 focus:ring-sage/40 focus:border-sage" /></div>
+        <div><label for="inputEmail" class="block text-xs font-medium text-charcoal mb-1">Email Address</label><input id="inputEmail" type="email" value="lisanpappas@gmail.com" placeholder="you@example.com" class="w-full px-3.5 py-2.5 text-sm rounded-xl border border-stoneBorder bg-stoneBg focus:outline-none focus:ring-2 focus:ring-sage/40 focus:border-sage" /></div>
+        <div><label for="inputBio" class="block text-xs font-medium text-charcoal mb-1">Business Bio</label><textarea id="inputBio" rows="3" class="w-full px-3.5 py-2.5 text-sm rounded-xl border border-stoneBorder bg-stoneBg focus:outline-none focus:ring-2 focus:ring-sage/40 focus:border-sage resize-none">Helping homeowners reimagine, plan, and execute thoughtful residential exterior and interior design and remodeling projects—from initial vision and spatial flow to material selection and remodeling consulting.</textarea></div>
+        <button type="button" onclick="applyCustomizations()" class="w-full py-2.5 rounded-xl bg-sage hover:bg-sageDark text-white text-sm font-medium transition-colors">Apply Changes to Card</button>
+      </div>
+      <div class="h-px bg-stoneBorder my-5"></div>
+      <div>
+        <h3 class="text-sm font-semibold text-charcoal mb-1">QR Code Generator</h3>
+        <p class="text-xs text-mutedText mb-3">Paste your free hosted URL (e.g., GitHub Pages, Netlify Drop, or Canva) to create a scannable QR code for business cards or flyers.</p>
+        <div class="flex gap-2 mb-4"><input id="qrUrlInput" type="url" placeholder="https://your-free-page.netlify.app" class="flex-1 px-3 py-2 text-xs rounded-xl border border-stoneBorder bg-stoneBg focus:outline-none focus:ring-2 focus:ring-sage/40 focus:border-sage" /><button type="button" onclick="generateQRCode()" class="px-4 py-2 rounded-xl bg-charcoal hover:bg-[#2d332f] text-white text-xs font-medium transition-colors shrink-0">Generate</button></div>
+        <div class="bg-stoneBg border border-stoneBorder rounded-2xl p-4 flex flex-col items-center"><div id="qrcode" class="p-3 bg-white rounded-xl border border-stoneBorder/80 shadow-sm"></div><p id="qrCaption" class="text-[11px] text-mutedText mt-2.5 text-center break-all"></p>
+          <button type="button" onclick="downloadQRCode()" class="mt-3 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl border border-stoneBorder bg-white hover:border-bronze text-charcoal text-xs font-medium transition-all"><svg class="w-3.5 h-3.5 text-sage" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3"/></svg><span>Download QR Code (PNG)</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const cardState = {
+      businessName: 'LP Design',
+      title: 'Residential Home Exterior & Interior Design and Remodeling Consulting',
+      linkedinUrl: 'https://www.linkedin.com/in/lisapiperleedap',
+      email: 'lisanpappas@gmail.com',
+      bio: 'Helping homeowners reimagine, plan, and execute thoughtful residential exterior and interior design and remodeling projects—from initial vision and spatial flow to material selection and remodeling consulting.'
+    };
+    let qrInstance = null;
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.textContent = message;
+      toast.classList.remove('opacity-0', 'pointer-events-none');
+      toast.classList.add('opacity-100');
+      setTimeout(() => {
+        toast.classList.remove('opacity-100');
+        toast.classList.add('opacity-0', 'pointer-events-none');
+      }, 2400);
+    }
+
+    function copyEmailAddress() {
+      const tempInput = document.createElement('input');
+      tempInput.value = cardState.email;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      tempInput.setSelectionRange(0, 99999);
+      try {
+        document.execCommand('copy');
+        const label = document.getElementById('copyBtnLabel');
+        label.textContent = 'Copied!';
+        showToast('Email copied to clipboard');
+        setTimeout(() => { label.textContent = 'Copy Email'; }, 1800);
+      } catch (err) {
+        showToast('Could not copy automatically');
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    function downloadVCard() {
+      const vcard = [
+        'BEGIN:VCARD', 'VERSION:3.0', `FN:${cardState.businessName}`, `ORG:${cardState.businessName}`,
+        `TITLE:${cardState.title}`, `EMAIL;TYPE=INTERNET,WORK:${cardState.email}`,
+        `URL:${cardState.linkedinUrl}`, `NOTE:${cardState.bio.replace(/\n/g, ' ')}`, 'END:VCARD'
+      ].join('\r\n');
+      const blob = new Blob([vcard], { type: 'text/vcard;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'LP-Design.vcf';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('Contact card (vCard) downloaded');
+    }
+
+    function openOwnerModal() {
+      const modal = document.getElementById('ownerModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      const qrInput = document.getElementById('qrUrlInput');
+      if (!qrInput.value) {
+        qrInput.value = window.location.href.startsWith('http') ? window.location.href : cardState.linkedinUrl;
+      }
+      generateQRCode();
+    }
+
+    function closeOwnerModal() {
+      const modal = document.getElementById('ownerModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function handleBackdropClick(e) {
+      if (e.target.id === 'ownerModal') closeOwnerModal();
+    }
+
+    function applyCustomizations() {
+      const newLinkedIn = document.getElementById('inputLinkedIn').value.trim();
+      const newEmail = document.getElementById('inputEmail').value.trim();
+      const newBio = document.getElementById('inputBio').value.trim();
+      if (newLinkedIn) {
+        cardState.linkedinUrl = newLinkedIn;
+        document.getElementById('linkedinLink').href = newLinkedIn;
+      }
+      if (newEmail) {
+        cardState.email = newEmail;
+        document.getElementById('emailLink').href = `mailto:${newEmail}`;
+        document.getElementById('displayEmailText').textContent = newEmail;
+      }
+      if (newBio) {
+        cardState.bio = newBio;
+        document.getElementById('displayBio').textContent = newBio;
+      }
+      showToast('Card updated!');
+    }
+
+    function generateQRCode() {
+      const container = document.getElementById('qrcode');
+      const caption = document.getElementById('qrCaption');
+      const url = document.getElementById('qrUrlInput').value.trim() || cardState.linkedinUrl;
+      container.innerHTML = '';
+      qrInstance = new QRCode(container, {
+        text: url, width: 180, height: 180,
+        colorDark: '#1F2421', colorLight: '#FFFFFF', correctLevel: QRCode.CorrectLevel.H
+      });
+      caption.textContent = url;
+    }
+
+    function downloadQRCode() {
+      const container = document.getElementById('qrcode');
+      const canvas = container.querySelector('canvas');
+      const img = container.querySelector('img');
+      let dataUrl = '';
+      if (canvas) dataUrl = canvas.toDataURL('image/png');
+      else if (img && img.src) dataUrl = img.src;
+      if (!dataUrl) {
+        showToast('Generate a QR code first');
+        return;
+      }
+      const a = document.createElement('a');
+      a.href = dataUrl;
+      a.download = 'LP-Design-QR-Code.png';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      showToast('QR code downloaded!');
+    }
+  </script>
+</body>
+</html>
