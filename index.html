@@ -3,17 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LP Design | Residential Design &amp; Remodeling Consulting</title>
+  <title>LP Design — Residential Design &amp; Remodeling Consulting</title>
   <style>
     :root {
-      --bg: #F6F4F0;
-      --card: #FFFFFF;
-      --text: #1F2421;
-      --muted: #5C645E;
-      --accent: #3F4E45;
-      --accent-hover: #2E3A33;
-      --border: #E5E1D8;
-      --subtle: #F0EDE6;
+      --bg: #F4F1EA;
+      --surface: #FCFBF8;
+      --ink: #1C201E;
+      --muted: #5A625D;
+      --rule: #E3DDD2;
+      --accent: #2F3D35;
+      --accent-ink: #FFFFFF;
+      --accent-hover: #222D27;
+      --chip-bg: #EFECE5;
     }
 
     * {
@@ -23,83 +24,131 @@
     }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
       min-height: 100vh;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(47, 61, 53, 0.06), transparent 55%),
+        var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 20px;
-      line-height: 1.5;
+      padding: 28px 18px;
+      -webkit-font-smoothing: antialiased;
     }
 
-    .card {
+    .sheet {
       width: 100%;
-      max-width: 420px;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 36px 28px;
-      box-shadow: 0 12px 32px rgba(31, 36, 33, 0.06);
-      text-align: center;
+      max-width: 440px;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow:
+        0 20px 50px rgba(28, 32, 30, 0.07),
+        0 2px 6px rgba(28, 32, 30, 0.04);
     }
 
-    .monogram {
-      width: 64px;
-      height: 64px;
-      margin: 0 auto 18px;
-      border-radius: 16px;
+    .top-bar {
+      height: 5px;
       background: var(--accent);
-      color: #FFFFFF;
-      display: flex;
+    }
+
+    .inner {
+      padding: 36px 30px 32px;
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      text-align: center;
+      margin-bottom: 18px;
+    }
+
+    .lockup {
+      text-align: center;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .mark {
+      display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-size: 22px;
-      font-weight: 600;
-      letter-spacing: 0.06em;
+      width: 58px;
+      height: 58px;
+      border-radius: 16px;
+      border: 1px solid #D5CFC3;
+      background: #FFFFFF;
+      color: var(--accent);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 21px;
+      letter-spacing: 0.04em;
+      margin-bottom: 14px;
     }
 
     h1 {
-      font-size: 28px;
-      font-weight: 600;
-      letter-spacing: 0.02em;
-      margin-bottom: 6px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 32px;
+      font-weight: 400;
+      letter-spacing: 0.01em;
+      line-height: 1.15;
+      color: var(--ink);
     }
 
-    .tagline {
-      font-size: 15px;
+    .subtitle {
+      margin-top: 10px;
+      font-size: 14.5px;
+      line-height: 1.6;
       color: var(--muted);
-      margin-bottom: 24px;
+      max-width: 34ch;
+      margin-left: auto;
+      margin-right: auto;
     }
 
-    .divider {
-      height: 1px;
-      background: var(--border);
-      margin: 0 auto 24px;
-      width: 60%;
+    .scope {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 7px;
+      margin-top: 18px;
+    }
+
+    .chip {
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--accent);
+      background: var(--chip-bg);
+      border: 1px solid #E1DBD0;
+      padding: 5px 11px;
+      border-radius: 999px;
     }
 
     .actions {
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 10px;
+      margin-top: 24px;
     }
 
     .btn {
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
+      gap: 9px;
       width: 100%;
       padding: 14px 18px;
-      border-radius: 12px;
-      font-size: 15px;
+      border-radius: 13px;
+      font-size: 14.5px;
       font-weight: 600;
+      letter-spacing: 0.01em;
       text-decoration: none;
       cursor: pointer;
       border: 1px solid transparent;
-      transition: background 0.15s ease, transform 0.1s ease;
+      transition: background-color 0.16s ease, border-color 0.16s ease, transform 0.08s ease;
     }
 
     .btn:active {
@@ -108,7 +157,7 @@
 
     .btn-primary {
       background: var(--accent);
-      color: #FFFFFF;
+      color: var(--accent-ink);
     }
 
     .btn-primary:hover {
@@ -116,124 +165,104 @@
     }
 
     .btn-secondary {
-      background: var(--subtle);
-      color: var(--text);
-      border-color: var(--border);
+      background: #FFFFFF;
+      color: var(--ink);
+      border-color: var(--rule);
     }
 
     .btn-secondary:hover {
-      background: #E8E3D9;
+      background: #F6F3EC;
+      border-color: #D4CEC2;
     }
 
-    .btn:focus-visible,
-    .copy-link:focus-visible {
-      outline: 3px solid rgba(63, 78, 69, 0.35);
-      outline-offset: 3px;
-    }
-
-    .contact-row {
-      margin-top: 22px;
+    .footer {
+      margin-top: 24px;
       padding-top: 18px;
-      border-top: 1px solid var(--border);
-      font-size: 14px;
-      color: var(--muted);
+      border-top: 1px solid var(--rule);
       display: flex;
       flex-direction: column;
       align-items: center;
       gap: 6px;
+      text-align: center;
     }
 
-    .email-text {
-      color: var(--text);
+    .email {
+      font-size: 13.5px;
       font-weight: 500;
+      color: var(--ink);
       word-break: break-all;
     }
 
-    .copy-link {
+    .copy-btn {
       background: none;
       border: none;
       color: var(--accent);
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 600;
       cursor: pointer;
+      padding: 2px 6px;
       text-decoration: underline;
-      padding: 4px;
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .btn {
-        transition: none;
-      }
+      text-underline-offset: 3px;
     }
   </style>
 </head>
 <body>
-  <main class="card">
-    <div class="monogram" aria-hidden="true">LP</div>
-    <h1>LP Design</h1>
-    <p class="tagline">
-      Residential home exterior and interior design and remodeling consulting.
-    </p>
-    <div class="divider"></div>
+  <article class="sheet">
+    <div class="top-bar" aria-hidden="true"></div>
+    <div class="inner">
+      <p class="eyebrow">Consulting Practice</p>
 
-    <div class="actions">
-      <a
-        class="btn btn-primary"
-        href="https://www.linkedin.com/in/lisapiperleedap"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Connect on LinkedIn
-      </a>
+      <header class="lockup">
+        <div class="mark" aria-hidden="true">LP</div>
+        <h1>LP Design</h1>
+        <p class="subtitle">
+          Residential home exterior and interior design and remodeling consulting.
+        </p>
+        <div class="scope" aria-label="Services">
+          <span class="chip">Exterior Design</span>
+          <span class="chip">Interior Design</span>
+          <span class="chip">Remodeling Advisory</span>
+        </div>
+      </header>
 
-      <a class="btn btn-secondary" href="mailto:lisanpappas@gmail.com">
-        Send an Email
-      </a>
+      <nav class="actions" aria-label="Contact links">
+        <a
+          class="btn btn-primary"
+          href="https://www.linkedin.com/in/lisapiperleedap"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          LinkedIn Profile
+        </a>
 
-      <button class="btn btn-secondary" id="saveVcardBtn" type="button">
-        Save Contact
-      </button>
+        <a class="btn btn-secondary" href="mailto:lisanpappas@gmail.com">
+          Email Consultation
+        </a>
+
+        <button class="btn btn-secondary" id="saveVcardBtn" type="button">
+          Save Contact Card
+        </button>
+      </nav>
+
+      <footer class="footer">
+        <span class="email">lisanpappas@gmail.com</span>
+        <button class="copy-btn" id="copyEmailBtn" type="button">Copy email address</button>
+      </footer>
     </div>
-
-    <div class="contact-row">
-      <span class="email-text">lisanpappas@gmail.com</span>
-      <button class="copy-link" id="copyEmailBtn" type="button" aria-live="polite">
-        Copy email address
-      </button>
-    </div>
-  </main>
+  </article>
 
   <script>
     const copyBtn = document.getElementById('copyEmailBtn');
-
-    async function copyEmailAddress() {
-      if (navigator.clipboard && window.isSecureContext) {
-        await navigator.clipboard.writeText('lisanpappas@gmail.com');
-        return;
-      }
-
-      const textArea = document.createElement('textarea');
-      textArea.value = 'lisanpappas@gmail.com';
-      textArea.setAttribute('readonly', '');
-      textArea.style.position = 'fixed';
-      textArea.style.opacity = '0';
-      document.body.appendChild(textArea);
-      textArea.select();
-      const copied = document.execCommand('copy');
-      textArea.remove();
-      if (!copied) throw new Error('Copy command failed');
-    }
-
     copyBtn.addEventListener('click', async () => {
       try {
-        await copyEmailAddress();
-        copyBtn.textContent = 'Copied!';
+        await navigator.clipboard.writeText('lisanpappas@gmail.com');
+        copyBtn.textContent = 'Copied to clipboard';
       } catch {
-        copyBtn.textContent = 'Copy manually above';
+        copyBtn.textContent = 'Select email above to copy';
       }
       setTimeout(() => {
         copyBtn.textContent = 'Copy email address';
-      }, 2000);
+      }, 2200);
     });
 
     const vcardBtn = document.getElementById('saveVcardBtn');
@@ -241,9 +270,10 @@
       const vcard = [
         'BEGIN:VCARD',
         'VERSION:3.0',
-        'FN:LP Design',
+        'FN:Lisa Pappas — LP Design',
+        'N:Pappas;Lisa;;;',
         'ORG:LP Design',
-        'TITLE:Residential Design and Remodeling Consulting',
+        'TITLE:Residential Exterior & Interior Design / Remodeling Consulting',
         'EMAIL;TYPE=INTERNET:lisanpappas@gmail.com',
         'URL:https://www.linkedin.com/in/lisapiperleedap',
         'END:VCARD'
